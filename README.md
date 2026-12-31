@@ -1,0 +1,1 @@
+How do we decide where to expand an electricity network when future demand is uncertain? This project explores optimal transmission line investments while balancing construction and operating costs, using Python, Pyomo and Benders' decomposition.
